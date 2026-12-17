@@ -1,0 +1,121 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The size-one row and both endpoints of the cumulative bound belong to the theorem’s domain. The triangle separately has the initial size-zero entry.",
+      "clause": "domain-and-family-equivalences",
+      "conclusion": "The existence of e requires a bijection of the two families at the same n and k.",
+      "definitions": "The two carriers are the cumulative-family subtypes of permutations of Fin n for the common source pattern and the chosen target pattern.",
+      "dependencies": "Uses WirdanePattern, wirdaneCumulativeFamily, Fin n, and equivalences of subtypes.",
+      "hypotheses": "The explicit hypotheses are 1 ≤ n and k ≤ n. Naturals supply 0 ≤ k.",
+      "nonvacuity": "The decreasing source permutation and its prescribed images give one inhabitant for every admissible n and k.",
+      "quantifiers": "The universal quantifiers cover n and k before the target pattern. The equivalence can depend on all three.",
+      "scope_and_credit": "Theorem 3.5 gives the domain. Theorem 3.3 supplies the common 312 base for the bijective proof requested in Section 9. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem3 · https://arxiv.org/html/2605.14682v1#S9.I1.i2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There are no triples at sizes one and two. Every increasing triple is tested at larger sizes, including triples of nonconsecutive indices.",
+      "clause": "pattern-avoidance",
+      "conclusion": "Negation of the corresponding rank test on each increasing triple is classical avoidance. The family also requires the pattern’s reference position.",
+      "definitions": "For values a, b, c at that triple, the code tests b < c and c < a for 312, b < a and a < c for 213, a < c and c < b for 132, and c < a and a < b for 231.",
+      "dependencies": "Uses wirdaneOccurs, the order on Fin n, and wirdaneReferenceWithin.",
+      "hypotheses": "Permutations are injective, so the three values at distinct positions have distinct ranks.",
+      "nonvacuity": "At n = 3 a permutation equal to the forbidden rank word yields an occurrence at its unique increasing triple.",
+      "quantifiers": "For a candidate permutation the predicate checks every triple i < j < l of Fin n positions.",
+      "scope_and_credit": "Section 3 gives the avoidance families and Definition 3.1 uses them in the cumulative construction. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The maximum must be first at k = 0, and any position is allowed at k = n − 1 and k = n.",
+      "clause": "312-maximum-from-left",
+      "conclusion": "The strata through k place the maximum at one-based position at most k + 1. Identity preserves this family and its inversion count.",
+      "definitions": "The maximum test is (π i).val + 1 = n. The value i.val is its distance from the left.",
+      "dependencies": "Uses the 312 branches of wirdaneReferenceWithin, wirdaneSymmetry, and wirdaneSelectedStatistic.",
+      "hypotheses": "For n ≥ 1 the permutation takes the maximum at exactly one position.",
+      "nonvacuity": "The decreasing permutation is a 312-avoider whose maximum is first.",
+      "quantifiers": "The implication applies at every Fin n position of each candidate 312-avoider.",
+      "scope_and_credit": "Definition 3.1 uses the maximum at exact position j + 1 for 312. Theorem 3.5 assigns inversion weight. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At k = 0 the maximum is last. The bound is automatic at k = n − 1 and k = n.",
+      "clause": "213-maximum-from-right",
+      "conclusion": "The strata through k place the maximum at one-based position at least n − k. Reversal reflects the position while retaining the maximum value.",
+      "definitions": "The maximum test is (π i).val + 1 = n. Its right distance is n - 1 - i.val.",
+      "dependencies": "Uses the 213 branch of wirdaneReferenceWithin and Fin.revPerm acting on positions.",
+      "hypotheses": "The right distance is an ordinary nonnegative integer because i.val is at most n − 1.",
+      "nonvacuity": "The increasing permutation is a 213-avoider with maximum last. It is the reversal of the decreasing source witness.",
+      "quantifiers": "The implication applies at every Fin n position of each candidate 213-avoider.",
+      "scope_and_credit": "Definition 3.1 uses the maximum at exact position n − j for 213. Theorem 3.5 assigns coinversion weight. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At k = 0 the minimum is first. The bound is automatic at k = n − 1 and k = n.",
+      "clause": "132-minimum-from-left",
+      "conclusion": "The strata through k place the minimum at one-based position at most k + 1. Complement sends the maximum to the minimum at the same position.",
+      "definitions": "The minimum test is (π i).val = 0 and its left distance is i.val.",
+      "dependencies": "Uses the 132 branch of wirdaneReferenceWithin and Fin.revPerm acting on values.",
+      "hypotheses": "The unique minimum exists because the permutation is surjective and the size is positive.",
+      "nonvacuity": "The increasing permutation is a 132-avoider with minimum first. It is the complement of the decreasing source witness.",
+      "quantifiers": "The implication applies at every Fin n position of each candidate 132-avoider.",
+      "scope_and_credit": "Definition 3.1 uses the minimum at exact position j + 1 for 132. Theorem 3.5 assigns coinversion weight. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At k = 0 the minimum is last. The bound is automatic at k = n − 1 and k = n.",
+      "clause": "231-minimum-from-right",
+      "conclusion": "The strata through k place the minimum at one-based position at least n − k. Reverse-complement exchanges the reference value and reflects its position.",
+      "definitions": "The minimum test is (π i).val = 0 and its right distance is n - 1 - i.val.",
+      "dependencies": "Uses the 231 branch of wirdaneReferenceWithin and Fin.revPerm acting on both positions and values.",
+      "hypotheses": "The value test picks the unique minimum and the right distance is nonnegative for every Fin n index.",
+      "nonvacuity": "The decreasing permutation is a 231-avoider with minimum last. It is the reverse-complement of the decreasing source witness.",
+      "quantifiers": "The implication applies at every Fin n position of each candidate 231-avoider.",
+      "scope_and_credit": "Definition 3.1 uses the minimum at exact position n − j for 231. Theorem 3.5 assigns inversion weight. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 1 the maps fix the unique permutation. At k = n the restrictions are the corresponding maps on full avoidance classes.",
+      "clause": "prescribed-symmetries",
+      "conclusion": "Reversing the rank word 312 produces 213. Complementing the ranks produces 132. Applying both produces 231. With the reflected or complemented extremum bounds, the inverse laws imply the four subtype bijections.",
+      "definitions": "Fin.revPerm sends the zero-based index or value i to n − 1 − i. Composing it before and after the permutation implements reversal and complement respectively. The final branch implements complement after reversal.",
+      "dependencies": "Uses Mathlib’s Fin.revPerm and the application order of Equiv.trans.",
+      "hypotheses": "The ambient type supplies actual permutations and both operations are involutions. They commute because they act on positions and values separately.",
+      "nonvacuity": "At n = 3 and k = 2, the permutation 213 is sent to 213, 312, 231, and 132 by the four maps in order.",
+      "quantifiers": "The target pattern selects one map on the ambient permutation type. The forward-map equality applies to each source subtype member.",
+      "scope_and_credit": "The local import notes specify and derive these witnesses for the request in Section 9. The paper points to its planned Article III for symmetries. https://arxiv.org/html/2605.14682v1#S9.I1.i2 · https://arxiv.org/html/2605.14682v1#bib.bib13",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 1 there are zero pairs. At n = 2 there is one pair and the two possible permutations exhibit both comparison outcomes.",
+      "clause": "selected-statistics",
+      "conclusion": "The code assigns inversions to 312 and 231 and coinversions to 213 and 132.",
+      "definitions": "wirdaneInv counts ordered position pairs with the first index smaller and its value larger. Every increasing position pair is an inversion or a coinversion because the values are distinct. Their total is n.choose 2.",
+      "dependencies": "Finset.univ uses instFintypeProd for Fin n × Fin n through import Mathlib.Data.Fintype.Prod. The pinned module constructs the universe from the two component universes. Finset.filter, cardinality, and Nat.choose implement the count. https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Prod.lean",
+      "hypotheses": "Permutation injectivity gives the two exclusive comparisons. The inversion count is at most n.choose 2, so natural subtraction gives exactly the number of coinversions.",
+      "nonvacuity": "The increasing permutation has zero inversions and n.choose 2 coinversions. The decreasing permutation reverses those counts.",
+      "quantifiers": "The definitions apply to every permutation, and the pattern chooses its statistic.",
+      "scope_and_credit": "Section 3 defines inversions and coinversions. Theorem 3.5 selects these weights by pattern. https://arxiv.org/html/2605.14682v1#S3 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At n = 1 the weight equality is zero equals zero. At k = 0 it matches the sole decreasing source permutation to one image per family.",
+      "clause": "pointwise-statistic-preservation",
+      "conclusion": "Reversal and complement each exchange inversion and coinversion counts. Their composition preserves the inversion count, as does identity. The selected image statistic therefore equals the source inversion count for every member.",
+      "definitions": "On one-based positions, reversal corresponds to the reflected increasing pair n + 1 − b < n + 1 − a. Complement fixes the pair and reverses the comparison of its values.",
+      "dependencies": "Uses the symmetry and selected-statistic definitions. Reindexing finite sums by the equivalences and applying Theorem 3.3 gives the polynomial conclusion.",
+      "hypotheses": "For any admissible n and k the corresponding map restricts to an equivalence of the cumulative families.",
+      "nonvacuity": "At n = 2 and k = 1 the source counts zero and one occur. Their respective images have the same two exponents for every chosen pattern.",
+      "quantifiers": "Every member of the source subtype satisfies both the prescribed-map equation and the weight equation.",
+      "scope_and_credit": "Equation (7) is the source’s weighted identity. Section 2 of the import notes derives the pointwise witness argument used by the explicit formulation. https://arxiv.org/html/2605.14682v1#S3.E7 · https://arxiv.org/html/2605.14682v1#S9.I1.i2",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "db7c513d3e7b00a73ef7c32c4469281cc360f7442ecf9a1026ea30247f12f573",
+  "repository": "lean4human/L4H-20261217-212659-4A30-WirdaneCatalanPermutationBijections",
+  "reviewer_operation": "site-review-H9Qgfzh_kjxpBYDWCKEsANLhEDibec1JKpnj_q4eWlA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The v1 PDF and HTML identify Wirdane Youssouf as sole author and date the announcement 14 May 2026. Definition 3.1 on p. 3 gives the exact-position strata and cumulative union. Theorem 3.5 on p. 4 gives the four statistic assignments and Equation (7) for every n ≥ 1 and 0 ≤ k ≤ n. Section 9 item (2) on p. 9 asks for a “Bijective proof of Theorem 3.5 [13].” The paper reports a computer check through size five. Section 8 advertises Article III and the bibliography marks it in preparation. The explicit witness derivation is documented in Section 2 of the local import notes. The advertised continuation’s contents were unverified in this review. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem1 · https://arxiv.org/html/2605.14682v1#S3.Thmtheorem5 · https://arxiv.org/html/2605.14682v1#S9.I1.i2 · https://arxiv.org/html/2605.14682v1#bib.bib13\n\nThe rank of each value is determined by the two strict comparisons in its branch. Position reversal reads the rank word backward, value complement sends rank r to 4 − r, and reverse-complement applies both. Acting on 312 gives 213, 132, and 231 respectively. If the maximum originally occurs at one-based position s, reversal changes its position to n + 1 − s, complement changes the maximum to the minimum at position s, and their composition changes both. This turns the bound s ≤ k + 1 into the required left or right bound in every family. The two operations are commuting involutions, so these conditions transfer in both directions. At j = n the exact-position formula would require position n + 1 or zero, so that stratum contributes nothing. This accounts for the diagonal k = n and every smaller bound.\n\nReflection sends increasing position pairs bijectively to increasing pairs in opposite positional order. It exchanges inversion and coinversion counts. Complement flips the comparison of the values at each pair, exchanging the counts again. Thus identity and reverse-complement preserve inversions, and reversal and complement preserve the exponent when the image is weighted by coinversions. Reindex each family’s weighted sum along its verified bijection to obtain the 312 inversion sum of Theorem 3.3 and hence Equation (7) for all four patterns. This covers the full source question. A separate enumeration checked all four restrictions for sizes one through seven and all cumulative bounds, including 8,216 pointwise equalities. https://arxiv.org/html/2605.14682v1#S3.Thmtheorem3 · https://arxiv.org/html/2605.14682v1#S3.E7\n\nCorrectedFrozenREADME.md matches the root README at commit 3cac08681fbefda87e46e1acd90aeb64408bac7d. Its additions to the original frozen README are the attribution, predecessor commit, and Chinese statement. CorrectedBilingualAdmin.json preserves the original bilingual statement, assumptions, source, references, and authorship. The English statement, assumptions, and source and the Chinese statement match the corresponding README text. All six source anchors resolve in the v1 HTML. The saved KaTeX annotations match all 34 English and 35 Chinese formulas in the translations. Each of the nine proposal clauses quotes a nonempty contiguous string from each corrected frozen file. https://github.com/lean4human/L4H-20261217-212659-4A30-WirdaneCatalanPermutationBijections/commit/3cac08681fbefda87e46e1acd90aeb64408bac7d\n\nThe 2,296 corrected Lean bytes agree with both Lean paths at the corrected source commit, the corrected admin Lean input, and the source correction request. SHA-256 is 017aab9d3855a77acde2cd6e890a09ed358245c2d4038971481fb0106a35ec6f, as recorded in the revision 4 review context. The original frozen target agrees with the revision 1 digest and differs by the insertion of the single line import Mathlib.Data.Fintype.Prod. Source PR #1 run 50163539168 failed at target extraction with the reported missing Fintype for Fin n × Fin n. The repository environment pins Mathlib at 56a005855ea17e0b0958f73ec801ae140b0a1679. The module at that pin provides instFintypeProd using the finite universes of both factors, so it supplies exactly the instance needed by the inversion count. This verification uses pinned source inspection. The registry at the reviewed commit is still preparing and records the predecessor digest. This review is bound to the revision 4 digest from the corrected context and corrected file bytes. https://github.com/lean4human/L4H-20261217-212659-4A30-WirdaneCatalanPermutationBijections/actions/runs/50163539168 · https://github.com/leanprover-community/mathlib4/blob/56a005855ea17e0b0958f73ec801ae140b0a1679/Mathlib/Data/Fintype/Prod.lean · https://github.com/lean4human/L4H-20261217-212659-4A30-WirdaneCatalanPermutationBijections/blob/3cac08681fbefda87e46e1acd90aeb64408bac7d/lean/targets.json",
+  "source_digest": "a3373d8cf654d2b911a900a12ecccd126f2d92d90e8be17ec3e345a3c6847d06",
+  "target_id": "proposition"
+}
