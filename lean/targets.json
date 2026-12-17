@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-212659-4A30-WirdaneCatalanPermutationBijections",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "dbb64b51dd9e1df9ec7a6ecf6cfa456c3970c786bc720e4589f56a8ff4f567ee",
+      "source": {
+        "revision": "fe18bf75d7b0017d65277255512f8ff069a1c224",
+        "path": "README.md",
+        "sha256": "efd82d2c67ed9c7d61e9600bd698f0caadcac5f76fec14fae6693302df24de51",
+        "authors": [
+          "Wirdane Youssouf"
+        ],
+        "locator": "Section 3, Theorem 3.5, p. 4, and Section 9, item (2), p. 9.",
+        "prior_credit": "Wirdane Youssouf defined the cumulative families, stated the statistic classification in Theorem 3.5, and requested a bijective proof in Section 9. Version 1 points to [13] for the symmetries and lists that follow-up as in preparation."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $n\\ge 1$ and $0\\le k\\le n$, prove that identity, reversal, complement, and reverse-complement restrict to bijections from $S'_{n,k}(312)$ to $S'_{n,k}(312)$, $S'_{n,k}(213)$, $S'_{n,k}(132)$, and $S'_{n,k}(231)$, respectively. For each map $f_\\tau$ with target pattern $\\tau$, prove that\n\n$$\n\\operatorname{st}_{\\tau}(f_\\tau(\\pi))=\\operatorname{inv}(\\pi)\n\\qquad(\\pi\\in S'_{n,k}(312)).\n$$",
+          "title": "Explicit bijections for Wirdane’s Catalan permutation families",
+          "value": "Formalize each prescribed permutation symmetry as a bijection of the cumulative families at the same index, preserving the statistic chosen in Theorem 3.5."
+        },
+        "zh": {
+          "statement": "证明对任意整数 $n\\ge 1$ 和 $0\\le k\\le n$，恒等映射、反序、补值、反序后补值分别限制为从 $S'_{n,k}(312)$ 到 $S'_{n,k}(312)$、$S'_{n,k}(213)$、$S'_{n,k}(132)$、$S'_{n,k}(231)$ 的双射。对每个目标模式为 $\\tau$ 的映射 $f_\\tau$，证明\n\n$$\n\\operatorname{st}_{\\tau}(f_\\tau(\\pi))=\\operatorname{inv}(\\pi)\n\\qquad(\\pi\\in S'_{n,k}(312)).\n$$",
+          "title": "Wirdane 的 Catalan 排列集合之间的显式双射",
+          "value": "将指定的排列对称变换形式化为同一累积指标下的双射，并证明其保留定理 3.5 指定的统计量。"
+        }
+      }
+    }
+  }
 }
