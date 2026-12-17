@@ -1,5 +1,6 @@
 import Mathlib.Data.Fin.Rev
 import Mathlib.Data.Fintype.Perm
+import Mathlib.Data.Fintype.Prod
 import Mathlib.Data.Nat.Choose.Basic
 
 inductive WirdanePattern where
