@@ -13,11 +13,11 @@
     "proposition": {
       "kind": "open-question",
       "state": "preparing",
-      "target_digest": "dbb64b51dd9e1df9ec7a6ecf6cfa456c3970c786bc720e4589f56a8ff4f567ee",
+      "target_digest": "017aab9d3855a77acde2cd6e890a09ed358245c2d4038971481fb0106a35ec6f",
       "source": {
-        "revision": "fe18bf75d7b0017d65277255512f8ff069a1c224",
+        "revision": "3cac08681fbefda87e46e1acd90aeb64408bac7d",
         "path": "README.md",
-        "sha256": "efd82d2c67ed9c7d61e9600bd698f0caadcac5f76fec14fae6693302df24de51",
+        "sha256": "a3373d8cf654d2b911a900a12ecccd126f2d92d90e8be17ec3e345a3c6847d06",
         "authors": [
           "Wirdane Youssouf"
         ],
